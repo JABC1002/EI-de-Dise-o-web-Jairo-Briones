@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        NOTICIAS
+    </title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container-fluid position-relative py-3 bg-black border-bottom">
+
+        <div class="d-flex gap-2 col-3">
+            <a href="https://www.marvel.com/movies" class="text-white text-decoration-none ps- ">PAGINA OFICIAL</a>
+
+        </div>
+
+        <img
+            src="img/logo-marvel.png"
+            class="position-absolute top-50 start-50 translate-middle rounded"
+            style="width: 150px; height: 50px"
+            alt="Logo Marvel">
+
+    </div>
+
+    <ul class="nav justify-content-center gap-4 text-black bg-black py-2">
+        <li class="nav-item">
+            <a class="nav-link active text-white" aria-current="page" href="index.html">
+                <i class="bi bi-newspaper"></i>
+                INICIO
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active text-white" aria-current="page" href="noticias.html">
+                <i class="bi bi-newspaper"></i>
+                NOTICIAS
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link text-white" href="historietas.html">
+                <i class="bi bi-book-fill"></i>
+                HISTORIETAS 
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link text-white" href="contacto.html">
+                <i class="bi bi-file-person-fill"></i>
+                CONTACTO
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link text-white" aria-disabled="true" href="juegos.html">
+                <i class="bi bi-joystick"></i>
+                JUEGOS
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link text-white" href="cine.html" aria-disabled="true">
+                <i class="bi bi-camera-reels-fill"></i>
+                CINE</a>
+        </li>
+    </ul>  
+<main>
+    <div class="container m-5">
+
+        <ul class="nav nav-tabs col-10 col-md-10">
+            <li class="nav-item">
+                <button class="nav-link active"
+                        data-bs-toggle="tab"
+                        data-bs-target="#ropa">
+                    Novedades de esta semana
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tecnologia">
+                    Los cómics digitales más vendidos
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#novedad">
+                    Novedades en Marvel Unlimited
+                </button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#gratis">
+                    Lee gratis
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content mt-4 offset-md-2 col-md-10 offset-lg-0">
+
+            <div class="tab-pane fade show active" id="ropa">
+
+                <div class="row offset-lg-0 col-lg-12 gap-3">
+                
+                    <div class="card offset-1 offset-md-0 col-lg-2" style="width: 16rem;">
+                        <img src="img/godzilla.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Godzilla conquista el multiverso (2026) #1</h5>
+                            <p class="card-text">¡Godzilla y Knull conquistan el Universo 616! Doom, Spider-Man y otros héroes enfrentan kaijus multiversales en una batalla por sobrevivir.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 6 de Marzo del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-lg-0 col-lg-2" style="width: 16rem;">
+                        <img src="img/xmen.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">EL ASESINATO DEL FUEGO INFANTIL</h5>
+                            <p class="card-text"> Tras un asesinato en una fiesta de Sebastian Shaw, Wolverine y Jubilee investigan un misterio que amenaza el futuro de los mutantes.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 4 de Marzo del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-0  col-lg-2" style="width: 16rem;">
+                        <img src="img/ysi.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">¿Y SI…? JESSICA JONES (2026)</h5>
+                            <p class="card-text">Jessica Jones obtiene poderes arácnidos y debe enfrentar al Duende Verde, reviviendo su pasado mientras intenta detener una nueva amenaza.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 2 de Marzo del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-lg-0 " style="width: 16rem;">
+                        <img src="img/gambito.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Gambito: Se busca (2026) #1</h5>
+                            <p class="card-text">Gambit regresa a su ciudad natal en una aventura explosiva, escrita por Chris Claremont, legendario cocreador del icónico mutante. </p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 28 de Febrero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mt-5 offset-lg-0 col-lg-12 gap-3">
+                    <div class="card offset-1 offset-md-0" style="width: 16rem;">
+                        <img src="img/spiderman.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Spider-Man: Un largo camino a casa </h5>
+                            <p class="card-text"> Frank debe proteger el Cubo en las selvas de Sudamérica, mientras un gigantesco monstruo verde persigue al único superviviente de su escuadrón.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 21 de Febrero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-lg-0" style="width: 16rem;">
+                        <img src="img/c-marvel.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Capitana Marvel: Pasado Oscuro</h5>
+                            <p class="card-text">Capitana Marvel queda atrapada en un reino psíquico y enfrenta recuerdos dolorosos mientras lucha por sobrevivir a la trampa de Desecrator.
+                            </p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 18 de Febrero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card offset-1 offset-md-0" style="width: 16rem;">
+                        <img src="img/portrait.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Guardianes Imperiales (2026) #5</h5>
+                            <p class="card-text">Gamora, Capitana Marvel y un equipo secreto enfrentan intrigas, enemigos inesperados y peligros cósmicos mientras cumplen misiones bajo las órdenes de Maximus.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 15 de Febrero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card offset-1 offset-lg-0" style="width: 16rem;">
+                        <img src="img/wonder.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Wonder Man (2026) #5</h5>
+                            <p class="card-text">Wonder Man enfrenta caos, muerte y dudas mientras intenta salvar Los Ángeles, entre romances inesperados y una misteriosa amenaza.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 12 de Febrero del 2027">Más información
+                            </button>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+            <div class="tab-pane fade" id="tecnologia">
+
+                <div class="row offset-lg-0 col-lg-12 gap-3">
+                     <div class="card offset-1 offset-md-0  col-lg-12" style="width: 16rem;">
+                        <img src="img/xmen1.jpg" class="w-100p" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">X-MEN: LA ERA DE LA REVELACIÓN</h5>
+                            <p class="card-text">En un futuro dominado por mutantes, la Era de la Revelación oculta una mentira que desata una rebelión y amenaza al Universo Marvel.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 10 de Febrero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-1 offset-lg-0" style="width: 16rem;">
+                        <img src="img/moon.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Moon Knight: El puño de Khonshu</h5>
+                            <p class="card-text">Moon Knight regresa en un especial que continúa su historia, reúne al equipo de la Misión de Medianoche y prepara su nueva era.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 5 de Febrero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-0" style="width: 16rem;">
+                        <img src="img/miracle.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Miracleman (2022)</h5>
+                            <p class="card-text">Miracleman celebra cuarenta años de historia con grandes talentos y prepara una nueva era, incluyendo el esperado regreso de Gaiman y Buckingham.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 3 de Febrero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-1 offset-lg-0" style="width: 16rem;">
+                        <img src="img/hulk.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Hulk Inmortal (2020)</h5>
+                            <p class="card-text">Hulk descubre oscuros secretos sobre Brian Banner en historias clave que exploran su aterradora conexión con el Ser Supremo.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 1 de Febrero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="tab-pane fade" id="novedad">
+
+                <div class="row offset-lg-0 col-lg-12 gap-3">
+                    <div class="card offset-1 offset-md-0" style="width: 16rem;">
+                        <img src="img/arma.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">ARMAGEDDON/X-MEN CGD 2026</h5>
+                            <p class="card-text">Los héroes Marvel enfrentan a Hulk Rojo mientras Armageddon amenaza con destruirlo todo, preparando el terreno para los grandes eventos del verano.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 25 de Enero del 2027 "> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-1 offset-lg-0" style="width: 16rem;">
+                        <img src="img/spidey.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">SPIDEY Y SUS INCREÍBLES AMIGOS CGD 2026</h5>
+                            <p class="card-text">Spidey, Spin y Ghost-Spider enfrentan nuevas aventuras cuando Symbie, una alienígena cambiaformas, aparece para alterar la vida de Jeff, el tiburón terrestre.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 22 de Enero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-0" style="width: 16rem;">
+                        <img src="img/imperial.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Guardianes Imperiales</h5>
+                            <p class="card-text">Los Guardianes Imperiales enfrentan una peligrosa misión en Xarth, donde un poderoso secreto podría destruir la Unión Galáctica o cambiar su futuro.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 18 de Enero del 2027 "> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-1 offset-lg-0" style="width: 16rem;">
+                        <img src="img/depre.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">ALIEN, PREDATOR Y EL PLANETA DE LOS SIMIOS CGD 2026 </h5>
+                            <p class="card-text">Alien, Predator y El Planeta de los Simios se cruzan en historias llenas de xenomorfos, guerreros Yautja y peligrosas aventuras.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 12 de Enero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    
+                </div>
+
+            </div>
+
+            <div class="tab-pane fade" id="gratis">
+
+                <div class="row offset-lg-0 col-lg-12 gap-3">
+
+                    <div class="card offset-1 offset-md-0" style="width: 16rem;">
+                        <img src="img/chee.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Chee'ilth</h5>
+                            <p class="card-text">Adéntrate en la historia del origen del guerrero de las Primeras Naciones Chee'ilth.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 10 de Enero del 2027"> Más información
+                            </button>
+                            
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-1 offset-lg-0" style="width: 16rem;">
+                        <img src="img/spiderman2.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Spider-Man 2</h5>
+                            <p class="card-text">En el período previo a los eventos de Marvel's Spider-Man 2, Peter y Miles unen fuerzas para enfrentarse a una amenaza completamente nueva.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 8 de Enero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-0" style="width: 16rem;">
+                        <img src="img/good.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">GODS Primer vistazo al cómic Infinity</h5>
+                            <p class="card-text">Doctor Strange enfrenta un Evento Babilónico mientras fuerzas cósmicas redefinen el equilibrio entre magia y ciencia en el Universo Marvel.</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 5 de Enero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card offset-1 offset-md-1 offset-lg-0" style="width: 16rem;">
+                        <img src="img/fpur.jpg" class="w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">S: Los Cuatro Cincos</h5>
+                            <p class="card-text">En memoria y homenaje a las víctimas y héroes del 11 de septiembre de 2001, cuyo recuerdo perdura en nuestros corazones.
+</p>
+                            <button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Se estrenará el 1 de Enero del 2027"> Más información
+                            </button>
+                        </div>
+                    </div>
+
+
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</main>
+<footer>
+    <div class="bg-black text-white">
+        <p class="pt-5 text-center fs-4">
+            Evaluación integral Isil@2026-I
+        </p>
+        <p class="ps-5">
+            Curso de Diseño y Desarrollo Web
+        </p>
+        <div class="iconos-index d-flex justify-content-end align-items-center pb-5 pe-5 gap-4">
+            <a href="https://www.instagram.com/spiderman" class="text-decoration-none text-white">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/Marvel/" class="text-decoration-none text-white">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://x.com/SpiderMan" class="text-decoration-none text-white">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+        </div>
+
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+
+        tooltipTriggerList.forEach(tooltipTriggerEl => {
+            new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+    </script>
+</body>
+</html>

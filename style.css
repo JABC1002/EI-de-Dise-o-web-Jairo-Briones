@@ -1,0 +1,68 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+.carrusel-img{
+    width: 100%;
+    height: 500px;  
+    object-fit: contain;
+}
+.parrafo-spiderman{
+    font-family: sans-serif;
+}
+.spiderman{
+    height:  500px;
+    width: 400px;
+}
+.col p{
+    text-align: justify;
+}
+
+/* noticias */
+.iconos-index a{
+    font-size: 30px;
+} 
+
+/* personajes */
+.table th{
+    border: 1px solid;
+    padding: 5px;
+}
+
+.container-mapa{
+    width: 500px;
+    height: 300px;
+}
+
+/* juegos */
+.carousel-inner img{
+    margin: auto;
+    height: 500px;
+    
+}
+.justify{
+    text-align: justify;
+}
+/* historietas */
+.card h5{
+    text-align: center;
+}
+.btn{
+    width: 100%;
+}
+
+/* juegos */
+
+.card-img-top {
+    width: 100%;
+}
+
+/* Pantallas grandes: 992px en adelante */
+@media (min-width: 992px) {
+    .card-img-top {
+        height: 400px;
+        width: 415px;
+    }
+}
